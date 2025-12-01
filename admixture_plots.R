@@ -76,7 +76,7 @@ p <- ggplot(df_long, aes(x = Specimen_ID, y = proportion, fill = cluster)) +
   geom_vline(xintercept = location_boundaries + 0.5, 
              colour = "black", linetype = "dashed", linewidth = 0.4) +
   scale_fill_brewer(palette = "Set2") +
-  facet_grid(. ~ Landscape, scales = "free_x", space = "free_x") +
+  facet_grid(. ~ Location, Landscape, scales = "free_x", space = "free_x") +
   theme_bw() +
   theme(
     axis.text.x = element_blank(),
